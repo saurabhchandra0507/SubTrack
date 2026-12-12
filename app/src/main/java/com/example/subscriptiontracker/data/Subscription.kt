@@ -21,7 +21,7 @@ enum class Category(val label: String) {
     NEWS("News"),
     GAMING("Gaming"),
     EDUCATION("Education"),
-    OTHER("Others"),
+    OTHER("Otherss"),
 }
 
 // One row in the "subscriptions" table. Each property becomes a column.
