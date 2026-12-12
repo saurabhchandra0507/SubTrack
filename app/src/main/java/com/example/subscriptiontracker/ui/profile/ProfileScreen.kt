@@ -428,7 +428,7 @@ private fun EditNameDialog(currentName: String, onDismiss: () -> Unit, onSave: (
                 onValueChange = { name = it },
                 label = "Full name",
                 leadingIcon = Icons.Rounded.Person,
-                error = if (name.isBlank()) "Name can't be empty" else null,
+                error = if (name.isBlank()) "Name cannot be empty" else null,
             )
         },
         confirmButton = {
